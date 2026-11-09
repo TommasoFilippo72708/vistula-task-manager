@@ -64,7 +64,11 @@ https://tommasofilippo72708.github.io/vistula-task-manager/
 
 This project includes a GitHub Pull Request collaboration exercise.
 
-The contributor page and contributor information file will be added by another student through a Pull Request.
+**Incoming Pull Request (merged):**
+https://github.com/TommasoFilippo72708/vistula-task-manager/pull/1
+
+**Outgoing Pull Request (merged):**
+https://github.com/vistula-team-project-73166/vistula-task-manager_73166/pull/1
 
 ## Author
 
